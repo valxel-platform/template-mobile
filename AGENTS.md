@@ -47,3 +47,8 @@ Docs: https://docs.expo.dev/eas/index.md
 - Screens use the tokens in `src/ui/theme.ts` and the components in `src/ui/components.tsx`; give every control an accessible label and a 48-point touch target.
 - An API change this app needs is added (expand) before the app uses it, and kept until no supported version needs it.
 - `npm test` keeps coverage above 90%; `npm run test:contract` updates the pact when a call changes.
+
+## Don't edit
+
+- `src/flags.ts`, `src/cohorts.ts`, `src/events.ts`, `src/errors.ts`: platform code; change it in the template.
+- `.github/workflows/security.yml` and `.github/scripts/`: managed by the platform.
