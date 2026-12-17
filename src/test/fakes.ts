@@ -86,7 +86,11 @@ export async function fakeServices(
     config,
     session,
     outbox,
-    api: { greeting: () => Promise.resolve({ message: "Hello, Ada!" }), ...options.api },
+    api: {
+      get: () => Promise.reject(new Error("not faked")),
+      greeting: () => Promise.resolve({ message: "Hello, Ada!" }),
+      ...options.api,
+    },
     upgrade: { required: false, listeners: new Set() },
     http,
   };

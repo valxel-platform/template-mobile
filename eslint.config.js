@@ -8,6 +8,7 @@ module.exports = defineConfig([
   expoConfig,
   {
     ignores: [
+      ".valxel/**",
       "dist/*",
       "coverage/*",
       "reports/*",

@@ -55,7 +55,7 @@
     "typecheck": "tsc --noEmit",
     "test": "jest --selectProjects unit --coverage",
     "test:watch": "jest --selectProjects unit --watch",
-    "test:contract": "jest --selectProjects contract",
+    "test:contract": "jest --selectProjects contract --passWithNoTests",
     "doctor": "expo-doctor",
     "bundle": "expo export --platform ios --platform android --output-dir dist"
   },

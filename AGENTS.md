@@ -48,6 +48,12 @@ Docs: https://docs.expo.dev/eas/index.md
 - An API change this app needs is added (expand) before the app uses it, and kept until no supported version needs it.
 - `npm test` keeps coverage above 90%; `npm run test:contract` updates the pact when a call changes.
 
+## The example
+
+The template's greetings screen (`GreetingsScreen`, `saveGreeting`) isn't in a product's repo: it
+starts with a signed-in `HomeScreen` (`.valxel/examples.yaml`). Read the API with `api.get<T>(path)`;
+change records through the outbox.
+
 ## Don't edit
 
 - `src/flags.ts`, `src/cohorts.ts`, `src/events.ts`, `src/errors.ts`: platform code; change it in the template.
