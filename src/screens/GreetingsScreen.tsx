@@ -8,7 +8,7 @@ import { saveGreeting } from "../api/client";
 import { ApiError, Offline } from "../api/http";
 import { useOutbox, useServices } from "../AppContext";
 import { reportError } from "../errors";
-import { Body, Button, Card, Field, Heading, Notice, Screen, Title } from "../ui/components";
+import { Body, Button, Card, Field, Heading, Notice, Screen, Title } from "@valxel/ui/native";
 
 const ID = /^[a-z0-9][a-z0-9-]{0,63}$/;
 

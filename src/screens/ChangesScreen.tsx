@@ -1,7 +1,7 @@
 /** Changes made on this device that the API hasn't accepted yet, and what the person can do. */
 import { useOutbox, useServices } from "../AppContext";
 import type { Command } from "../outbox/outbox";
-import { Body, Button, Card, Heading, Notice, Screen, Title } from "../ui/components";
+import { Body, Button, Card, Heading, Notice, Screen, Title } from "@valxel/ui/native";
 
 function status(command: Command): string {
   if (command.state === "conflict") return "Someone else changed this first.";

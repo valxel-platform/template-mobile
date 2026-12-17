@@ -3,7 +3,7 @@
  * contract: the Pact consumer tests, in Node (they start a mock provider on a local port).
  */
 const ignoreNative =
-  "node_modules/(?!((jest-)?react-native|@react-native(-community)?|expo(nent)?|@expo(nent)?/.*|@expo-google-fonts/.*|react-navigation|@react-navigation/.*|@openfeature/.*))";
+  "node_modules/(?!((jest-)?react-native|@react-native(-community)?|expo(nent)?|@expo(nent)?/.*|@expo-google-fonts/.*|react-navigation|@react-navigation/.*|@openfeature/.*|@valxel/.*))";
 
 /** @type {import('jest').Config} */
 module.exports = {

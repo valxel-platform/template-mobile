@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useServices } from "../AppContext";
-import { Body, Button, Notice, Screen, Title } from "../ui/components";
+import { Body, Button, Notice, Screen, Title } from "@valxel/ui/native";
 
 export function SignInScreen() {
   const { session } = useServices();

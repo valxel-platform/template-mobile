@@ -4,7 +4,7 @@ import * as ScreenCapture from "expo-screen-capture";
 import { Text } from "react-native";
 import { flagProvider, installKey, startFlags, useFeature } from "./flags";
 import { protectScreens } from "./privacy";
-import { Body, Notice, Title } from "./ui/components";
+import { Body, Notice, Title } from "@valxel/ui/native";
 
 jest.mock("expo-screen-capture", () => ({
   preventScreenCaptureAsync: jest.fn(() => Promise.resolve()),
