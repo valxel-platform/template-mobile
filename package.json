@@ -12,7 +12,7 @@
     "expo-application": "~58.1.2",
     "expo-auth-session": "~58.0.19",
     "expo-constants": "~58.0.16",
-    "expo-crypto": "~58.0.8",
+    "expo-crypto": "~58.0.9",
     "expo-dev-client": "~58.0.21",
     "expo-linking": "~58.0.17",
     "expo-network": "~58.0.5",
