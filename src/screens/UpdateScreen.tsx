@@ -1,5 +1,5 @@
 import { Linking, Platform } from "react-native";
-import { Body, Button, Screen, Title } from "../ui/components";
+import { Body, Button, Screen, Title } from "@valxel/ui/native";
 
 /** Store pages: set them for the product's app (App Store id, Play package). */
 export const STORE_URL = Platform.select({

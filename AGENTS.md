@@ -44,7 +44,7 @@ Docs: https://docs.expo.dev/eas/index.md
 
 - Changes to data go through the outbox (`outbox.enqueue(...)`), never a direct write call: they must survive no signal and be retried with the same idempotency key.
 - Tokens only through `Session`; never store them or anything about a person outside the Keychain/Keystore and the outbox. No PHI in logs, push notifications or crash reports.
-- Screens use the tokens in `src/ui/theme.ts` and the components in `src/ui/components.tsx`; give every control an accessible label and a 48-point touch target.
+- Screens use the components and tokens from `@valxel/ui/native` (the valxel-ui repo, pinned by tag; change them there); give every control an accessible label and a 48-point touch target.
 - An API change this app needs is added (expand) before the app uses it, and kept until no supported version needs it.
 - `npm test` keeps coverage above 90%; `npm run test:contract` updates the pact when a call changes.
 

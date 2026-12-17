@@ -12,7 +12,7 @@ import { protectScreens } from "../privacy";
 import { SignInScreen } from "../screens/SignInScreen";
 import { UpdateScreen } from "../screens/UpdateScreen";
 import { createServices, type Services } from "../services";
-import { Body, Screen, Title } from "../ui/components";
+import { Body, Screen, Title } from "@valxel/ui/native";
 
 void SplashScreen.preventAutoHideAsync().catch(() => undefined);
 
