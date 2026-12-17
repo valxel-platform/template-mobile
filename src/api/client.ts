@@ -18,19 +18,20 @@ export interface SaveGreeting {
 }
 
 export interface ApiClient {
+  /** GET a path on the API (e.g. `/api/v1/intakes?limit=10`); anything but a 200 is an ApiError. */
+  get<T>(path: string): Promise<T>;
   greeting(name: string): Promise<Greeting>;
 }
 
 export function createApiClient(http: Http): ApiClient {
+  async function get<T>(path: string): Promise<T> {
+    const response = await http.send({ method: "GET", path });
+    if (response.status !== 200) throw ApiError.from(response, `GET ${path.replace(/\?.*/, "")}`);
+    return response.body as T;
+  }
   return {
-    async greeting(name) {
-      const response = await http.send({
-        method: "GET",
-        path: `/api/v1/greetings?name=${encodeURIComponent(name)}`,
-      });
-      if (response.status !== 200) throw ApiError.from(response, "GET /api/v1/greetings");
-      return response.body as Greeting;
-    },
+    get,
+    greeting: (name) => get<Greeting>(`/api/v1/greetings?name=${encodeURIComponent(name)}`),
   };
 }
 

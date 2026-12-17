@@ -1,0 +1,17 @@
+# The template's example feature (greetings). The template keeps it so its own checks have something
+# to exercise; a repo the Valxel SDLC makes from the template starts without it: each file under
+# `remove` is deleted, and each under `replace` is written from its starting version in
+# .valxel/start/. `valxel repos check` reports an entry that doesn't exist.
+remove:
+  - src/screens/GreetingsScreen.tsx
+  - src/screens/GreetingsScreen.test.tsx
+  - src/api/greeting.test.ts
+  - src/api/client.pact.test.ts
+  - pacts/template-mobile-template-service.json
+  - .maestro/flows/save-greeting-offline.yaml
+replace:
+  src/app/index.tsx: .valxel/start/src/app/index.tsx
+  src/screens/HomeScreen.tsx: .valxel/start/src/screens/HomeScreen.tsx
+  src/screens/HomeScreen.test.tsx: .valxel/start/src/screens/HomeScreen.test.tsx
+  src/api/client.ts: .valxel/start/src/api/client.ts
+  src/test/fakes.ts: .valxel/start/src/test/fakes.ts

@@ -87,7 +87,8 @@ jobs:
       - run: npm ci
       - run: npm run test:contract
       - name: Report results
-        if: ${{ !cancelled() }}
+        # None before a repo's first consumer contract: nothing to report.
+        if: ${{ !cancelled() && hashFiles('src/**/*.pact.test.ts') != '' }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 .github/scripts/report.py --context "contract / report" --junit reports/junit.xml
