@@ -9,7 +9,7 @@
     "@openfeature/web-sdk": "^1.10.0",
     "@sentry/react-native": "~8.28.0",
     "@valxel/ui": "github:valxel-platform/valxel-ui#v0.1.0",
-    "expo": "~58.0.26",
+    "expo": "~58.1.2",
     "expo-application": "~58.1.2",
     "expo-auth-session": "~58.0.19",
     "expo-constants": "~58.0.16",
