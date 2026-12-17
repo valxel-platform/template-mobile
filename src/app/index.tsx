@@ -1,3 +1,3 @@
-import { GreetingsScreen } from "../screens/GreetingsScreen";
+import { HomeScreen } from "../screens/HomeScreen";
 
-export default GreetingsScreen;
+export default HomeScreen;
